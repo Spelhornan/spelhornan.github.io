@@ -1,0 +1,36 @@
+.instruktion{
+	width: 700px;
+	height: 450px;
+	border: 2px palevioletred solid;
+	text-align: center;
+}
+.fas{
+	text-align: left;
+}
+.julbild{
+	height: 100px;
+	width: 50px;
+}
+.produktion{
+	border: 5px white solid;
+	height: 600px;
+	width: 800px;
+	text-align: left;
+	margin-left: -100px;
+}
+.fusion{
+	border: 5px white solid;
+	margin-left: 550px;
+}
+.bildF{
+	margin-left: -150px;
+	border: 7px white solid;
+}
+video {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+h1 {
+    font-size: 5rem;
+}
